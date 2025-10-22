@@ -1,0 +1,124 @@
+/* ======== RESETEO Y FUENTES ======== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #333;
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ======== ENCABEZADO ======== */
+header {
+  background: #a00000;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+  flex-wrap: wrap;
+}
+
+header h1 {
+  font-size: 1.8em;
+  letter-spacing: 2px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 15px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background: #fff;
+  color: #a00000;
+}
+
+/* ======== CONTENIDO PRINCIPAL ======== */
+main {
+  flex: 1;
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+main h2 {
+  color: #a00000;
+  font-size: 2em;
+  margin-bottom: 15px;
+}
+
+main p {
+  font-size: 1.1em;
+  margin-bottom: 10px;
+}
+
+.features {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.features p {
+  background: #f5f5f5;
+  border-left: 5px solid #a00000;
+  padding: 10px 15px;
+  width: 100%;
+  max-width: 500px;
+  border-radius: 5px;
+}
+
+/* ======== PIE DE PÁGINA ======== */
+footer {
+  background: #a00000;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: auto;
+}
+
+/* ======== RESPONSIVE ======== */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  nav {
+    width: 100%;
+    justify-content: center;
+  }
+
+  nav a {
+    padding: 10px;
+    font-size: 1em;
+  }
+
+  main {
+    padding: 20px;
+  }
+
+  main h2 {
+    font-size: 1.6em;
+  }
+}

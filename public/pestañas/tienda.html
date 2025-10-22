@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda | VINOVA</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../carrito.css">
+</head>
+<body>
+<header>
+  <h1>VINOVA</h1>
+  <nav>
+     <a href="../index.html">Inicio</a>
+    <a href="./servicios.html">Servicios</a>
+    <a href="./experiencia.html">Experiencia</a>
+    <a href="./contacto.html">Contacto</a>
+    <a href="./tienda.html">Tienda</a>
+  </nav>
+</header>
+
+<main>
+  <h2>Tienda</h2>
+  <p>Explora nuestros productos y cotiza fácilmente por WhatsApp.</p>
+
+  <div class="productos">
+    <div class="producto">
+      <img src="https://cdn.pixabay.com/photo/2017/02/28/17/37/window-2103327_1280.jpg" alt="Ventana corrediza">
+      <h3>Ventana corrediza</h3>
+      <p>Aluminio anodizado de alta durabilidad.</p>
+      <p><strong>$85</strong></p>
+      <button class="btn-agregar" data-nombre="Ventana corrediza" data-precio="85">Agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+      <img src="https://cdn.pixabay.com/photo/2016/09/30/20/20/door-1707960_1280.jpg" alt="Puerta de aluminio">
+      <h3>Puerta de aluminio</h3>
+      <p>Diseño elegante, ideal para interiores y exteriores.</p>
+      <p><strong>$120</strong></p>
+      <button class="btn-agregar" data-nombre="Puerta de aluminio" data-precio="120">Agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+      <img src="https://cdn.pixabay.com/photo/2015/03/26/09/54/glass-690226_1280.jpg" alt="Vidrio templado">
+      <h3>Vidrio templado</h3>
+      <p>Resistente, seguro y moderno.</p>
+      <p><strong>$60</strong></p>
+      <button class="btn-agregar" data-nombre="Vidrio templado" data-precio="60">Agregar al carrito</button>
+    </div>
+
+    <div class="producto">
+      <img src="https://cdn.pixabay.com/photo/2017/08/06/11/50/door-handle-2593765_1280.jpg" alt="Herrajes">
+      <h3>Herrajes</h3>
+      <p>Complementos para ventanas y puertas.</p>
+      <p><strong>$25</strong></p>
+      <button class="btn-agregar" data-nombre="Herrajes" data-precio="25">Agregar al carrito</button>
+    </div>
+  </div>
+
+  <section class="carrito">
+    <h3>🛒 Tu carrito</h3>
+    <ul id="lista-carrito"></ul>
+    <p class="total">Total: $<span id="total">0</span></p>
+    <a id="btnWhatsApp" href="#" target="_blank" class="whatsapp-btn">Enviar pedido por WhatsApp</a>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2025 VINOVA — Innovación y calidad para tus espacios</p>
+</footer>
+
+<script src="../script.js" defer></script>
+
+</body>
+</html>
